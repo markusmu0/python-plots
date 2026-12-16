@@ -1,3 +1,6 @@
+This repository is deprecated. It moved to https://gitlab.rlp.net/ag-rethfeld-public/python-plots#
+
+
 This repository contains the file figure.py and some examples how to use this file. The goal is to make plotting with python as simple as possible as nice as possible.
 The usage of subplots and contourplots is only rarely tested.
 
